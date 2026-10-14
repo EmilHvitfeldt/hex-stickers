@@ -224,3 +224,21 @@ All stickers are under with [CC0](LICENSE.md).
 Sticker sheet file is found [here](cats/HexStickerSheet-Tinymodels.ai)
 
 ![](cats/sticker-sheet.png)
+
+# Halloween
+
+```{r halloween-hexwall, echo=FALSE, message=FALSE, warning=FALSE}
+hexwall(
+  "halloween/PNG/",
+coords = tibble::tribble(
+  ~x, ~y,
+  1, 2, # chatlas
+  3, 2, # ellmer
+  2, 1, # ggplot2
+  4, 1 # tidyr
+))
+```
+
+All the hex logos as either [PNG](halloween/PNG/) or [SVG](halloween/SVG/).
+
+All stickers are under with [CC0](LICENSE.md).
